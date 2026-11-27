@@ -31,4 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
-application.properties
+# Local Spring Boot configuration (may contain credentials)
+application-local.yml
+application-local.yaml
+application-local.properties
+
+# Keep the safe shared configuration in Git
+!src/main/resources/application.yml
